@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nuestra Boda</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(180deg,#f8f8f8,#eeeeee);
+text-align:center;
+color:#333;
+}
+
+/* TITULOS */
+
+h1{
+font-size:50px;
+margin-top:80px;
+}
+
+h2{
+font-size:30px;
+margin-top:40px;
+}
+
+/* FOTO POLAROID */
+
+.polaroid{
+width:260px;
+background:white;
+padding:10px 10px 30px 10px;
+margin:40px auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transform:rotate(-2deg);
+animation:flotar 4s ease-in-out infinite;
+}
+
+.polaroid img{
+width:100%;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0px) rotate(-2deg)}
+50%{transform:translateY(-10px) rotate(-2deg)}
+100%{transform:translateY(0px) rotate(-2deg)}
+}
+
+/* BOTONES */
+
+.boton{
+display:inline-block;
+padding:14px 24px;
+margin:10px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+font-size:16px;
+background:linear-gradient(90deg,#a000c8,#003cff);
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:.2s;
+}
+
+.boton:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 18px rgba(0,0,0,0.3);
+}
+
+/* SECCIONES */
+
+section{
+padding:40px 20px;
+max-width:700px;
+margin:auto;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<section>
+
+<h1>¡Nos casamos! 💍</h1>
+
+<div class="polaroid">
+<img src="foto.jpg">
+</div>
+
+<h2>Midory & Amor</h2>
+
+<p>
+Con mucha emoción queremos compartir este día tan especial con ustedes.
+</p>
+
+</section>
+
+
+<section>
+
+<h2>📍 Detalles del evento</h2>
+
+<p>
+Fecha: 15 de Noviembre 2026<br>
+Lugar: Jardín de Eventos<br>
+Hora: 5:00 PM
+</p>
+
+</section>
+
+
+<section>
+
+<h2>Confirmar asistencia</h2>
+
+<a class="boton"
+href="https://wa.me/525525023200">
+Confirmar por WhatsApp 💌
+</a>
+
+</section>
+
+
+
+<section>
+
+<h2>🎁 Luna de miel</h2>
+
+<p>
+Después de tres años viviendo juntas, nuestro hogar ya está lleno de amor.<br><br>
+
+Si desean tener un detalle con nosotras, pueden contribuir a nuestro fondo de luna de miel.
+</p>
+
+<a class="boton" href="#">🍷 Cena romántica</a>
+
+<a class="boton" href="#">🌊 Excursión</a>
+
+<a class="boton" href="#">🏨 Noche de hotel</a>
+
+<a class="boton" href="#">✈️ Vuelo</a>
+
+</section>
+
+
+
+<section>
+
+<p style="font-size:14px;color:#777">
+Hecho con amor ❤️
+</p>
+
+</section>
+
+
+</body>
+</html>
